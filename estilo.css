@@ -21,4 +21,7 @@ a{color:var(--azul)}
 .cores{display:flex;gap:18px;flex-wrap:wrap;font-weight:700}
 .cores span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--c)}
 ol li{margin-bottom:6px}
+a.cartao.app{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--tinta)}
+a.cartao.app:hover{border-color:var(--azul)}
+a.cartao.app img{border-radius:14px;flex-shrink:0}
 footer{border-top:1px solid var(--borda);padding:20px 24px;text-align:center;color:var(--suave);font-size:14px;background:#fff}
