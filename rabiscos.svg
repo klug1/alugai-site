@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+  <!-- carrinho -->
+  <path d="M38 96c4-14 10-24 22-27 16-4 34-4 50 0 11 3 17 11 22 22l14 4c6 2 9 6 9 12v10c0 4-3 6-6 6H32c-4 0-6-2-6-6v-8c0-8 5-12 12-13z"/>
+  <circle cx="58" cy="124" r="10"/><circle cx="124" cy="124" r="10"/>
+  <path d="M62 72l-6 22M98 70l2 24"/>
+  <!-- pino de mapa -->
+  <path d="M300 40c-17 0-29 12-29 28 0 22 29 52 29 52s29-30 29-52c0-16-12-28-29-28z"/>
+  <circle cx="300" cy="68" r="9"/>
+  <!-- estrada tracejada -->
+  <path d="M190 210c40-20 90-18 130 6s92 30 150 6" stroke-dasharray="10 12"/>
+  <!-- moeda R$ -->
+  <circle cx="436" cy="110" r="30"/>
+  <path d="M426 96v28M426 96h10c6 0 9 4 9 8s-3 8-9 8h-10M436 112l10 12M454 98c-3-4-9-4-11 0-3 5 11 6 9 12-2 4-8 4-11 0M449 94v4M449 115v4"/>
+  <!-- chave -->
+  <circle cx="92" cy="300" r="16"/><circle cx="92" cy="300" r="5"/>
+  <path d="M106 308l52 28M138 326l-6 11M148 331l-6 11"/>
+  <!-- brilhos -->
+  <path d="M240 330v24M228 342h24M420 280v16M412 288h16M60 430v18M51 439h18"/>
+  <!-- calendário -->
+  <rect x="330" y="380" width="64" height="58" rx="8"/>
+  <path d="M330 398h64M346 372v14M378 372v14M344 412h8M362 412h8M380 412h6M344 424h8"/>
+  <!-- seta rabiscada -->
+  <path d="M150 440c30-24 66-28 100-10M238 418l14 13-18 7"/>
+  <!-- whatsapp balão -->
+  <path d="M470 330c0-20-17-34-38-34s-38 14-38 34 17 34 38 34c6 0 12-1 17-3l17 7-5-15c6-6 9-14 9-23z"/>
+  <path d="M418 330h28"/>
+</svg>

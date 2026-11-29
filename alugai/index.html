@@ -3,54 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alugaí — seus carros alugados, sob controle</title>
-<meta name="description" content="Aplicativo para quem aluga o próprio carro.">
+<title>Alugaí — quem tá com o carro, quem pagou e onde ele tá</title>
+<meta name="description" content="App para quem aluga o próprio carro: veja quem está devendo, o que vence e onde cada carro está. Versão de teste gratuita.">
+<meta property="og:title" content="Alugaí — quem tá com o carro, quem pagou e onde ele tá">
+<meta property="og:description" content="App para quem aluga o próprio carro: veja quem está devendo, o que vence e onde cada carro está. Versão de teste gratuita.">
+<meta name="theme-color" content="#0d1017">
 <link rel="icon" href="../alugai/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../estilo.css">
+<script src="../site.js" defer></script>
 </head>
-<body>
+<body class="rabiscado">
+
 <header class="topo">
-  <a class="marca" href="index.html"><img src="icone.png" alt="" width="36" height="36"><span>alugaí</span></a>
+  <a class="marca" href="../alugai/index.html"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3D5AFE"/><stop offset="1" stop-color="#6C4BFF"/></linearGradient></defs><rect width="100" height="100" rx="26" fill="url(#g)"/><path fill="#fff" fill-rule="evenodd" d="M50 16C36.2 16 26 26.6 26 40c0 16.8 24 44 24 44s24-27.2 24-44c0-13.4-10.2-24-24-24Zm-10 24a10 10 0 1 0 20 0a10 10 0 1 0-20 0Z"/><circle cx="71" cy="24" r="8" fill="#2FBF71" stroke="#fff" stroke-width="3"/></svg><span>alugaí</span></a>
   <nav>
-    <a href="termos.html">Termos</a>
-    <a href="privacidade.html">Privacidade</a>
-    <a href="excluir-conta.html">Excluir conta</a>
+    <a class="esconde" href="../alugai/index.html#como">Como funciona</a>
+    <a class="esconde" href="../alugai/termos.html">Termos</a>
+    <a class="esconde" href="../alugai/privacidade.html">Privacidade</a>
+    <span class="pilula">Versão de teste</span>
   </nav>
 </header>
 <main>
+  <section class="heroi">
+    <div>
+      <span class="etiqueta">Pra quem aluga o próprio carro</span>
+      <h1 class="gigante">
+        <span class="linha">Quem tá</span>
+        <span class="linha"><span class="troca" data-troca='[["devendo","#ff4d4f"],["vencendo","#ffc53d"],["em dia","#2fbf71"]]'>devendo</span>?</span>
+        <span class="linha">Você vê na hora.</span>
+      </h1>
+      <p class="lead">Seus carros, quem está com cada um e se o aluguel tá pago — <em>numa tela só</em>. Sem planilha, sem caderninho, sem ficar caçando comprovante no WhatsApp.</p>
+      <div class="botoes">
+        <a class="botao" href="mailto:alugai.suporteapp@gmail.com?subject=Quero%20testar%20o%20Aluga%C3%AD&body=Oi!%20Quero%20testar%20o%20Aluga%C3%AD.%20Tenho%20___%20carro(s)%20alugado(s).%20Meu%20celular%20%C3%A9%20Android%20%2F%20iPhone.">Quero testar <span class="seta">→</span></a>
+        <a class="botao vazado" href="#como">Como funciona</a>
+      </div>
+    </div>
+    <div class="palco" aria-hidden="true">
+      <div class="celular">
+        <div class="tela">
+          <p class="ola">Olá, Rafa</p>
+          <p class="sub">R$ 1.270,00 para receber em atraso</p>
+          <div class="carro" style="--c:#e5484d"><b>Onix 2021 · FJK-2A31</b><span>João Pereira</span><strong>Devendo R$ 650</strong></div>
+          <div class="carro" style="--c:#d99100"><b>HB20 2022 · GHT-4B12</b><span>Marcos Silva</span><strong>Vence em 2 dias</strong></div>
+          <div class="carro" style="--c:#2a9d5c"><b>Kwid 2023 · RTA-8C45</b><span>Ana Souza</span><strong>Em dia</strong></div>
+          <div class="carro" style="--c:#8b8d98"><b>Mobi 2022 · BRZ-5E90</b><span>Na garagem</span><strong>Disponível</strong></div>
+        </div>
+      </div>
+      <span class="adesivo a1">5 dias de atraso</span>
+      <span class="adesivo a2">vence sexta</span>
+      <span class="adesivo a3">✓ pago hoje</span>
+    </div>
+  </section>
 
-<section class="heroi">
-  <span class="selo">Versão de teste (beta) · gratuita</span>
-  <h1>Seus carros alugados, sob controle.</h1>
-  <p>O Alugaí é um aplicativo para quem aluga o próprio carro: veja quem está com cada carro, quem pagou e onde ele está, numa tela só.</p>
-</section>
-<div class="cartao">
-  <h2>As cores do Alugaí</h2>
-  <div class="cores">
-    <span style="--c:var(--vermelho)">Devendo</span>
-    <span style="--c:var(--amarelo)">Vence em breve</span>
-    <span style="--c:var(--verde)">Em dia</span>
-  </div>
-</div>
-<div class="cartao">
-  <h2>O que o app faz</h2>
-  <p>• Lista seus carros com a situação de cada aluguel e as próximas faturas.</p>
-  <p>• Lembra e cobra pelo WhatsApp quem está com pagamento atrasado.</p>
-  <p>• Gera um modelo de contrato de locação e registra o aceite de quem aluga.</p>
-  <p>• Mostra os carros no mapa a partir de rastreadores GPS instalados pelo dono.</p>
-</div>
-<div class="cartao">
-  <h2>Importante: versão de teste</h2>
-  <p>Nesta fase, <strong>o rastreamento é simulado</strong>: as posições no mapa são fictícias. O app é gratuito e nada é cobrado. Leia os <a href="termos.html">Termos de Uso</a>.</p>
-</div>
-<div class="cartao">
-  <h2>Quem somos</h2>
-  <p>O Alugaí é desenvolvido pela <strong>Chronos Solutions Tech</strong>, empresa brasileira de tecnologia.</p>
-  <p>Suporte e privacidade: <a href="mailto:alugai.suporteapp@gmail.com">alugai.suporteapp@gmail.com</a></p>
-</div>
+  <div class="faixa" aria-hidden="true"><div class="trilho">
+    <span>Quem tá com o carro <i></i> Quem pagou <i></i> Onde ele tá <i></i> Contrato no zap <i></i></span><span>Quem tá com o carro <i></i> Quem pagou <i></i> Onde ele tá <i></i> Contrato no zap <i></i></span>
+  </div></div>
+
+  <section class="secao" id="como">
+    <span class="etiqueta surge">Como funciona</span>
+    <h2 class="gigante surge">Três passos.<br><span class="italico">E acabou a bagunça.</span></h2>
+    <div class="passos">
+      <div class="passo surge"><span class="num">01</span><div><h3>Cadastra o carro</h3><p>Modelo, placa, quem está com ele e quanto paga por semana ou por mês. Leva menos de dois minutos.</p></div></div>
+      <div class="passo surge"><span class="num">02</span><div><h3>Manda o contrato no zap</h3><p>O app monta o contrato com os dados do aluguel. A pessoa responde “ACEITO” e o aceite fica registrado com data e hora.</p></div></div>
+      <div class="passo surge"><span class="num">03</span><div><h3>Olha as cores</h3><p>Vermelho, devendo. Amarelo, vence logo. Verde, em dia. As faturas aparecem sozinhas toda semana ou todo mês.</p></div></div>
+    </div>
+  </section>
+
+  <section class="secao">
+    <span class="etiqueta surge">O que tem dentro</span>
+    <ul class="recursos">
+      <li class="surge"><strong>Cobrança no WhatsApp</strong><span>Um toque e a mensagem sai pronta, com o valor e os dias de atraso.</span></li>
+      <li class="surge"><strong>Carros no mapa</strong><span>Com o rastreador que você mesmo instala no seu carro.</span></li>
+      <li class="surge"><strong>Contrato com aceite</strong><span>Texto protegido: depois do aceite, ninguém altera.</span></li>
+      <li class="surge"><strong>Histórico de pagamentos</strong><span>Vencidas, próximas e o que entrou em cada mês.</span></li>
+      <li class="surge"><strong>Grátis até 2 carros</strong><span>Durante o teste, o Pro também está liberado.</span></li>
+    </ul>
+    <div class="aviso surge">
+      <h3>Papo reto: é versão de teste</h3>
+      <p>O rastreamento ainda é <strong>simulado</strong> — as posições no mapa são de mentirinha, só para você conhecer o app. Não use para segurança nem para recuperar carro.</p>
+      <p>O app é gratuito e nada é cobrado. Tudo está explicado nos <a href="termos.html">Termos de Uso</a>.</p>
+    </div>
+  </section>
+
+  <section class="final">
+    <h2 class="gigante surge">Bora organizar<span class="italico">essa frota aí?</span></h2>
+    <a class="botao" href="mailto:alugai.suporteapp@gmail.com?subject=Quero%20testar%20o%20Aluga%C3%AD&body=Oi!%20Quero%20testar%20o%20Aluga%C3%AD.%20Tenho%20___%20carro(s)%20alugado(s).%20Meu%20celular%20%C3%A9%20Android%20%2F%20iPhone.">Quero testar o Alugaí <span class="seta">→</span></a>
+  </section>
 </main>
-<footer>
-  <p>Alugaí é um produto da <a href="../index.html">Chronos Solutions Tech</a>. Contato: <a href="mailto:alugai.suporteapp@gmail.com">alugai.suporteapp@gmail.com</a></p>
+
+<footer class="rodape">
+  <span>Alugaí é um produto da <a href="../index.html">Chronos Solutions Tech</a> · 2026</span>
+  <nav>
+    <a href="../alugai/termos.html">Termos de Uso</a>
+    <a href="../alugai/privacidade.html">Privacidade</a>
+    <a href="../alugai/excluir-conta.html">Excluir conta</a>
+    <a href="mailto:alugai.suporteapp@gmail.com">alugai.suporteapp@gmail.com</a>
+  </nav>
 </footer>
+<div class="cursor" aria-hidden="true"></div>
 </body>
 </html>
